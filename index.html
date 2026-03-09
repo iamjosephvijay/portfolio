@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Joseph Vijay - Senior Android & Mobile Application Developer with 7+ years of experience building scalable mobile applications and real-time platforms.">
+    <meta name="keywords" content="Android Developer, Mobile Developer, Kotlin, Flutter, Jetpack Compose, Portfolio">
+    <meta name="author" content="Joseph Vijay">
+    <title>Joseph Vijay | Senior Mobile Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-code">&lt;/&gt;</div>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Cursor glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">{</span>JV<span class="logo-bracket">}</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#showcase" class="nav-link">Showcase</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#github" class="nav-link">GitHub</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button class="nav-menu-btn" id="navMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-in">
+                    <span class="badge-dot"></span>
+                    Available for new projects
+                </div>
+                <h1 class="hero-name animate-in">
+                    <span class="hero-greeting">Hello, I'm</span>
+                    <span class="hero-title-name">Joseph<br>Vijay</span>
+                </h1>
+                <div class="hero-role animate-in">
+                    <span class="role-prefix">&gt;&gt;</span>
+                    <span class="typed-text" id="typedText"></span>
+                    <span class="typed-cursor">|</span>
+                </div>
+                <p class="hero-tagline animate-in">
+                    Building scalable mobile applications and real-time platforms
+                </p>
+                <div class="hero-stats animate-in">
+                    <div class="stat">
+                        <span class="stat-number" data-count="7">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="15">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Enterprise Clients</span>
+                    </div>
+                </div>
+                <div class="hero-buttons animate-in">
+                    <a href="#projects" class="btn btn-primary">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg>
+                        View Projects
+                    </a>
+                    <a href="#" class="btn btn-secondary">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        Download Resume
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual animate-in">
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="code-title">Developer.kt</span>
+                    </div>
+                    <div class="code-body">
+                        <pre><code><span class="code-keyword">class</span> <span class="code-class">Developer</span> {
+    <span class="code-keyword">val</span> name = <span class="code-string">"Joseph Vijay"</span>
+    <span class="code-keyword">val</span> role = <span class="code-string">"Senior Mobile Dev"</span>
+    <span class="code-keyword">val</span> experience = <span class="code-number">7</span>
+
+    <span class="code-keyword">val</span> skills = <span class="code-function">listOf</span>(
+        <span class="code-string">"Android"</span>, <span class="code-string">"Kotlin"</span>,
+        <span class="code-string">"Flutter"</span>, <span class="code-string">"Compose"</span>
+    )
+
+    <span class="code-keyword">fun</span> <span class="code-function">build</span>() = <span class="code-string">"Amazing Apps"</span>
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about" class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polyline points="7 13 12 18 17 13"></polyline><polyline points="7 6 12 11 17 6"></polyline></svg>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;about&gt;</span>
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Crafting digital experiences for over 7 years</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="about-text glass-card">
+                        <p>I'm a <strong>Senior Android & Mobile Application Developer</strong> with over <strong>7 years</strong> of hands-on experience designing and delivering enterprise-grade mobile solutions. I specialize in building performant, scalable, and secure applications that drive real business impact.</p>
+                        <p>Throughout my career, I've had the privilege of working across diverse industries, each bringing unique challenges and opportunities to grow:</p>
+                        <div class="about-industries">
+                            <div class="industry-item">
+                                <div class="industry-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                                </div>
+                                <div>
+                                    <h4>E-Commerce</h4>
+                                    <p>Built full-featured shopping platforms with payment gateways, real-time inventory, and seamless checkout flows.</p>
+                                </div>
+                            </div>
+                            <div class="industry-item">
+                                <div class="industry-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                                </div>
+                                <div>
+                                    <h4>Fintech</h4>
+                                    <p>Developed secure financial applications with transaction management, analytics dashboards, and regulatory compliance.</p>
+                                </div>
+                            </div>
+                            <div class="industry-item">
+                                <div class="industry-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                                </div>
+                                <div>
+                                    <h4>Healthcare</h4>
+                                    <p>Created real-time video consultation platforms with WebRTC, push notifications, and HIPAA-aware data handling.</p>
+                                </div>
+                            </div>
+                            <div class="industry-item">
+                                <div class="industry-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div>
+                                    <h4>Transportation</h4>
+                                    <p>Engineered GPS tracking systems with route optimization, live map tracking, and fleet management dashboards.</p>
+                                </div>
+                            </div>
+                            <div class="industry-item">
+                                <div class="industry-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                                </div>
+                                <div>
+                                    <h4>CRM Systems</h4>
+                                    <p>Built comprehensive CRM tools with scheduling, reporting, real-time notifications, and organization management.</p>
+                                </div>
+                            </div>
+                            <div class="industry-item">
+                                <div class="industry-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4>Real-Time Communication</h4>
+                                    <p>Implemented chat and video calling platforms using WebRTC, Socket.io, and push notification systems.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="section-tag section-tag-close">&lt;/about&gt;</span>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;skills&gt;</span>
+                <h2 class="section-title">Tech Stack</h2>
+                <p class="section-subtitle">Technologies I work with daily</p>
+            </div>
+            <div class="skills-grid">
+                <!-- Mobile Development -->
+                <div class="skill-category glass-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper gradient-1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                        </div>
+                        <h3>Mobile Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Android</span>
+                        <span class="skill-tag">Kotlin</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">Dart</span>
+                        <span class="skill-tag">Jetpack Compose</span>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>Android / Kotlin</span><span>95%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="95"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>Flutter / Dart</span><span>85%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>Jetpack Compose</span><span>90%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="90"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Architecture -->
+                <div class="skill-category glass-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper gradient-2">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <h3>Architecture</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MVVM</span>
+                        <span class="skill-tag">Clean Architecture</span>
+                        <span class="skill-tag">Modular Architecture</span>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>MVVM Pattern</span><span>95%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="95"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>Clean Architecture</span><span>90%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="90"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>Modular Architecture</span><span>85%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="85"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & Cloud -->
+                <div class="skill-category glass-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper gradient-3">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                        </div>
+                        <h3>Backend & Cloud</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">.NET</span>
+                        <span class="skill-tag">AWS</span>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>REST APIs / Retrofit</span><span>92%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="92"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>Firebase</span><span>88%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="88"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>AWS Cloud</span><span>75%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="75"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category glass-card">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrapper gradient-4">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                        </div>
+                        <h3>Tools & DevOps</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Bitbucket</span>
+                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag">Play Console</span>
+                    </div>
+                    <div class="skill-bar-group">
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>Git / Version Control</span><span>95%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="95"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>CI/CD Pipelines</span><span>80%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="80"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-bar-info"><span>Play Console</span><span>90%</span></div>
+                            <div class="skill-bar"><div class="skill-bar-fill" data-width="90"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="section-tag section-tag-close">&lt;/skills&gt;</span>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;projects&gt;</span>
+                <h2 class="section-title">Enterprise Projects</h2>
+                <p class="section-subtitle">Solutions I've built for enterprise clients</p>
+            </div>
+            <div class="projects-grid">
+                <!-- E-commerce -->
+                <div class="project-card glass-card">
+                    <div class="project-icon gradient-1">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="32" height="32"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    </div>
+                    <h3 class="project-title">Enterprise E-Commerce Platform</h3>
+                    <p class="project-desc">Mobile shopping platform with integrated payment gateway, smart cart system, real-time order tracking, and personalized product recommendations.</p>
+                    <div class="project-tech">
+                        <span>Kotlin</span>
+                        <span>MVVM</span>
+                        <span>Retrofit</span>
+                        <span>Firebase</span>
+                        <span>Payment SDK</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-category">E-Commerce</span>
+                        <span class="project-status">
+                            <span class="status-dot"></span>
+                            Production
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Fintech -->
+                <div class="project-card glass-card">
+                    <div class="project-icon gradient-2">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="32" height="32"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3 class="project-title">Financial Services App</h3>
+                    <p class="project-desc">Secure finance application with comprehensive transaction management, analytics dashboard, multi-factor authentication, and real-time reporting.</p>
+                    <div class="project-tech">
+                        <span>Kotlin</span>
+                        <span>Clean Arch</span>
+                        <span>Encryption</span>
+                        <span>Biometrics</span>
+                        <span>.NET API</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-category">Fintech</span>
+                        <span class="project-status">
+                            <span class="status-dot"></span>
+                            Production
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Healthcare -->
+                <div class="project-card glass-card">
+                    <div class="project-icon gradient-3">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="32" height="32"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                    </div>
+                    <h3 class="project-title">Healthcare Consultation Platform</h3>
+                    <p class="project-desc">Real-time video consultation app using WebRTC for seamless doctor-patient communication with push notifications and appointment scheduling.</p>
+                    <div class="project-tech">
+                        <span>Kotlin</span>
+                        <span>WebRTC</span>
+                        <span>Socket.io</span>
+                        <span>FCM</span>
+                        <span>AWS</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-category">Healthcare</span>
+                        <span class="project-status">
+                            <span class="status-dot"></span>
+                            Production
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Transportation -->
+                <div class="project-card glass-card">
+                    <div class="project-icon gradient-4">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="32" height="32"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    </div>
+                    <h3 class="project-title">Transportation & Tracking System</h3>
+                    <p class="project-desc">GPS-based tracking system with intelligent route optimization, live map tracking, driver management, and fleet analytics dashboard.</p>
+                    <div class="project-tech">
+                        <span>Kotlin</span>
+                        <span>Google Maps</span>
+                        <span>Location API</span>
+                        <span>Firebase</span>
+                        <span>Coroutines</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-category">Transportation</span>
+                        <span class="project-status">
+                            <span class="status-dot"></span>
+                            Production
+                        </span>
+                    </div>
+                </div>
+
+                <!-- CRM -->
+                <div class="project-card glass-card">
+                    <div class="project-icon gradient-5">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="32" height="32"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h3 class="project-title">CRM & Organization Management</h3>
+                    <p class="project-desc">Comprehensive business CRM app with employee scheduling, automated reports, real-time notifications, and organization hierarchy management.</p>
+                    <div class="project-tech">
+                        <span>Flutter</span>
+                        <span>Dart</span>
+                        <span>.NET API</span>
+                        <span>Firebase</span>
+                        <span>SQLite</span>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-category">Enterprise</span>
+                        <span class="project-status">
+                            <span class="status-dot"></span>
+                            Production
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <span class="section-tag section-tag-close">&lt;/projects&gt;</span>
+        </div>
+    </section>
+
+    <!-- Mobile Showcase -->
+    <section class="section showcase" id="showcase">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;showcase&gt;</span>
+                <h2 class="section-title">App Showcase</h2>
+                <p class="section-subtitle">Mobile UI designs and app experiences</p>
+            </div>
+            <div class="showcase-carousel">
+                <div class="showcase-track" id="showcaseTrack">
+                    <!-- Phone 1 -->
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="mock-app">
+                                <div class="mock-header">
+                                    <div class="mock-avatar"></div>
+                                    <div class="mock-title-bar">
+                                        <div class="mock-line w60"></div>
+                                        <div class="mock-line w40 light"></div>
+                                    </div>
+                                </div>
+                                <div class="mock-card-lg">
+                                    <div class="mock-chart"></div>
+                                    <div class="mock-line w80"></div>
+                                    <div class="mock-line w50 light"></div>
+                                </div>
+                                <div class="mock-row">
+                                    <div class="mock-card-sm"></div>
+                                    <div class="mock-card-sm"></div>
+                                </div>
+                                <div class="mock-list-item"></div>
+                                <div class="mock-list-item"></div>
+                            </div>
+                            <div class="mock-label">E-Commerce App</div>
+                        </div>
+                    </div>
+
+                    <!-- Phone 2 -->
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="mock-app">
+                                <div class="mock-header">
+                                    <div class="mock-avatar"></div>
+                                    <div class="mock-title-bar">
+                                        <div class="mock-line w60"></div>
+                                        <div class="mock-line w40 light"></div>
+                                    </div>
+                                </div>
+                                <div class="mock-card-lg">
+                                    <div class="mock-balance">
+                                        <div class="mock-line w40"></div>
+                                        <div class="mock-line-big w70"></div>
+                                    </div>
+                                </div>
+                                <div class="mock-row">
+                                    <div class="mock-btn-round"></div>
+                                    <div class="mock-btn-round"></div>
+                                    <div class="mock-btn-round"></div>
+                                    <div class="mock-btn-round"></div>
+                                </div>
+                                <div class="mock-list-item"></div>
+                                <div class="mock-list-item"></div>
+                                <div class="mock-list-item"></div>
+                            </div>
+                            <div class="mock-label">Finance App</div>
+                        </div>
+                    </div>
+
+                    <!-- Phone 3 -->
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <div class="mock-app">
+                                <div class="mock-header">
+                                    <div class="mock-avatar"></div>
+                                    <div class="mock-title-bar">
+                                        <div class="mock-line w60"></div>
+                                        <div class="mock-line w40 light"></div>
+                                    </div>
+                                </div>
+                                <div class="mock-video-area">
+                                    <div class="mock-video-icon">
+                                        <svg viewBox="0 0 24 24" fill="white" width="32" height="32"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+                                    </div>
+                                </div>
+                                <div class="mock-row">
+                                    <div class="mock-btn-round"></div>
+                                    <div class="mock-btn-round red"></div>
+                                    <div class="mock-btn-round"></div>
+                                </div>
+                            </div>
+                            <div class="mock-label">Healthcare App</div>
+                        </div>
+                    </div>
+
+                    <!-- Phone 4 -->
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <div class="mock-app">
+                                <div class="mock-map-area">
+                                    <div class="mock-map-pin"></div>
+                                    <div class="mock-map-route"></div>
+                                    <div class="mock-map-pin second"></div>
+                                </div>
+                                <div class="mock-card-bottom">
+                                    <div class="mock-line w60"></div>
+                                    <div class="mock-line w80 light"></div>
+                                    <div class="mock-row">
+                                        <div class="mock-btn-sm"></div>
+                                        <div class="mock-btn-sm"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mock-label">Tracking App</div>
+                        </div>
+                    </div>
+
+                    <!-- Phone 5 -->
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <div class="mock-app">
+                                <div class="mock-header">
+                                    <div class="mock-avatar"></div>
+                                    <div class="mock-title-bar">
+                                        <div class="mock-line w60"></div>
+                                        <div class="mock-line w40 light"></div>
+                                    </div>
+                                </div>
+                                <div class="mock-card-lg">
+                                    <div class="mock-line w50"></div>
+                                    <div class="mock-line w70 light"></div>
+                                    <div class="mock-progress"></div>
+                                </div>
+                                <div class="mock-list-item"></div>
+                                <div class="mock-list-item"></div>
+                                <div class="mock-list-item"></div>
+                                <div class="mock-list-item"></div>
+                            </div>
+                            <div class="mock-label">CRM App</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="showcase-controls">
+                    <button class="showcase-btn" id="showcasePrev" aria-label="Previous">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    <div class="showcase-dots" id="showcaseDots"></div>
+                    <button class="showcase-btn" id="showcaseNext" aria-label="Next">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                </div>
+            </div>
+            <span class="section-tag section-tag-close">&lt;/showcase&gt;</span>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;experience&gt;</span>
+                <h2 class="section-title">Experience Timeline</h2>
+                <p class="section-subtitle">7+ years of building mobile excellence</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2023 - Present</div>
+                        <h3>Senior Mobile Developer</h3>
+                        <p>Leading mobile development teams, architecting enterprise solutions with Kotlin, Jetpack Compose, and Flutter. Driving adoption of Clean Architecture and CI/CD practices.</p>
+                        <div class="timeline-tags">
+                            <span>Kotlin</span>
+                            <span>Compose</span>
+                            <span>Flutter</span>
+                            <span>Team Lead</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2021 - 2023</div>
+                        <h3>Android Developer (Mid-Senior)</h3>
+                        <p>Developed complex enterprise applications including real-time communication platforms with WebRTC, healthcare consultation apps, and financial services solutions.</p>
+                        <div class="timeline-tags">
+                            <span>WebRTC</span>
+                            <span>MVVM</span>
+                            <span>Coroutines</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2019 - 2021</div>
+                        <h3>Android Developer</h3>
+                        <p>Built e-commerce platforms, GPS tracking systems, and CRM applications. Transitioned from Java to Kotlin and adopted modern Android architecture components.</p>
+                        <div class="timeline-tags">
+                            <span>Kotlin</span>
+                            <span>Java</span>
+                            <span>Maps API</span>
+                            <span>REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-date">2017 - 2019</div>
+                        <h3>Junior Android Developer</h3>
+                        <p>Started professional career building Android applications using Java. Learned fundamentals of mobile development, UI design patterns, and RESTful API integration.</p>
+                        <div class="timeline-tags">
+                            <span>Java</span>
+                            <span>Android SDK</span>
+                            <span>XML Layouts</span>
+                            <span>SQLite</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="section-tag section-tag-close">&lt;/experience&gt;</span>
+        </div>
+    </section>
+
+    <!-- GitHub Section -->
+    <section class="section github-section" id="github">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;github&gt;</span>
+                <h2 class="section-title">Open Source & GitHub</h2>
+                <p class="section-subtitle">My contributions and repositories</p>
+            </div>
+            <div class="github-content">
+                <div class="github-profile glass-card">
+                    <div class="github-avatar">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="64" height="64"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+                    </div>
+                    <h3>Joseph Vijay</h3>
+                    <p class="github-bio">Senior Mobile Developer | Android | Flutter | Kotlin</p>
+                    <div class="github-stats-row">
+                        <div class="github-stat">
+                            <span class="github-stat-number">20+</span>
+                            <span class="github-stat-label">Repositories</span>
+                        </div>
+                        <div class="github-stat">
+                            <span class="github-stat-number">500+</span>
+                            <span class="github-stat-label">Contributions</span>
+                        </div>
+                        <div class="github-stat">
+                            <span class="github-stat-number">50+</span>
+                            <span class="github-stat-label">Stars</span>
+                        </div>
+                    </div>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+                        View GitHub Profile
+                    </a>
+                </div>
+                <div class="github-repos">
+                    <div class="repo-card glass-card">
+                        <div class="repo-header">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                            <h4>android-mvvm-clean-architecture</h4>
+                        </div>
+                        <p>A production-ready Android project template following Clean Architecture with MVVM pattern, Coroutines, and Hilt DI.</p>
+                        <div class="repo-meta">
+                            <span class="repo-lang"><span class="lang-dot kotlin"></span>Kotlin</span>
+                            <span class="repo-stars">&#9733; 45</span>
+                            <span class="repo-forks">&#9741; 12</span>
+                        </div>
+                    </div>
+                    <div class="repo-card glass-card">
+                        <div class="repo-header">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                            <h4>jetpack-compose-ui-kit</h4>
+                        </div>
+                        <p>Reusable Jetpack Compose UI components library with Material 3 design system and dark theme support.</p>
+                        <div class="repo-meta">
+                            <span class="repo-lang"><span class="lang-dot kotlin"></span>Kotlin</span>
+                            <span class="repo-stars">&#9733; 32</span>
+                            <span class="repo-forks">&#9741; 8</span>
+                        </div>
+                    </div>
+                    <div class="repo-card glass-card">
+                        <div class="repo-header">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                            <h4>flutter-firebase-starter</h4>
+                        </div>
+                        <p>Flutter starter template with Firebase integration, authentication, Firestore, and push notifications pre-configured.</p>
+                        <div class="repo-meta">
+                            <span class="repo-lang"><span class="lang-dot dart"></span>Dart</span>
+                            <span class="repo-stars">&#9733; 28</span>
+                            <span class="repo-forks">&#9741; 15</span>
+                        </div>
+                    </div>
+                    <div class="repo-card glass-card">
+                        <div class="repo-header">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                            <h4>webrtc-video-call-android</h4>
+                        </div>
+                        <p>Android video calling application using WebRTC with signaling server, screen sharing, and chat functionality.</p>
+                        <div class="repo-meta">
+                            <span class="repo-lang"><span class="lang-dot kotlin"></span>Kotlin</span>
+                            <span class="repo-stars">&#9733; 19</span>
+                            <span class="repo-forks">&#9741; 6</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="section-tag section-tag-close">&lt;/github&gt;</span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;contact&gt;</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's build something great together</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon gradient-1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>josephvijay@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon gradient-2">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+                        </div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/josephvijay</p>
+                        </div>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon gradient-3">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+                        </div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p>github.com/josephvijay</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form glass-card" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project discussion" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+            <span class="section-tag section-tag-close">&lt;/contact&gt;</span>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">{</span>JV<span class="logo-bracket">}</span>
+                </div>
+                <p class="footer-text">Designed & Built by Joseph Vijay</p>
+                <div class="footer-links">
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+                    </a>
+                    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+                    </a>
+                    <a href="mailto:josephvijay@example.com" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                </div>
+                <p class="footer-copyright">&copy; 2026 Joseph Vijay. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
